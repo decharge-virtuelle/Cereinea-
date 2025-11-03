@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Article du blog Cereinea.fr - Découvrez nos conseils et astuces inspirants.">
+  <title>Cereinea.fr | Article</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+    body { background: #f9f9f9; color: #333; }
+
+    header {
+      background: linear-gradient(90deg, #ec407a, #7e57c2, #42a5f5);
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      font-size: 1.8em;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      text-decoration: none;
+      color: #333;
+      padding: 12px 18px;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+    nav a:hover {
+      background: #7e57c2;
+      color: #fff;
+      border-radius: 8px;
+    }
+
+    .banner {
+      width: 100%;
+      height: 300px;
+      background: url('images/banner-article.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+      font-size: 2em;
+      font-weight: bold;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .content {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .content h1 {
+      color: #7e57c2;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .content p {
+      line-height: 1.8;
+      font-size: 1.1em;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+
+    .content img {
+      width: 100%;
+      border-radius: 12px;
+      margin: 20px 0;
+    }
+
+    /* --- SECTION COMMENTAIRES --- */
+    .comments {
+      margin-top: 50px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .comments h3 {
+      color: #42a5f5;
+      margin-bottom: 15px;
+    }
+
+    .comment {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+
+    .comment:last-child {
+      border-bottom: none;
+    }
+
+    .comment strong {
+      color: #7e57c2;
+    }
+
+    .add-comment {
+      margin-top: 25px;
+    }
+
+    .add-comment input, .add-comment textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 1em;
+    }
+
+    .add-comment button {
+      padding: 10px 20px;
+      background: linear-gradient(90deg, #7e57c2, #42a5f5);
+      color: white;
+      border: none;
+      border-radius: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .add-comment button:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 60px;
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>Cereinea.fr</header>
+
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="apropos.html">À propos</a>
+    <a href="blog.html">Blog</a>
+    <a href="services.html">Services</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="temoignages.html">Témoignages</a>
+    <a href="contact.html">Contact</a>
+    <a href="faq.html">FAQ</a>
+    <a href="ressources.html">Ressources</a>
+  </nav>
+
+  <div class="banner">
+    Article du blog Cereinea
+  </div>
+
+  <div class="content">
+    <h1>Comment booster sa productivité en 2025</h1>
+    <img src="images/article-detail.jpg" alt="Productivité">
+    <p>
+      La productivité n’est pas une question de travailler plus, mais de travailler mieux.
+      En 2025, de nombreuses méthodes et outils numériques permettent de gagner du temps tout en gardant un bon équilibre.
+    </p>
+    <p>
+      Commencez par éliminer les distractions : notifications inutiles, multitâche excessif, etc.
+      Ensuite, adoptez la méthode des blocs de temps : consacrez des plages horaires à des tâches précises sans interruption.
+    </p>
+    <p>
+      Enfin, prenez soin de vous : sommeil, pauses et activité physique sont des piliers essentiels d’une efficacité durable.
+    </p>
+
+    <div class="comments">
+      <h3>Commentaires</h3>
+
+      <div class="comment">
+        <strong>Marie :</strong>
+        <p>Merci pour cet article ! J’ai commencé à appliquer la méthode des blocs et ça change tout 😍</p>
+      </div>
+
+      <div class="comment">
+        <strong>Jean :</strong>
+        <p>Excellent contenu, simple et clair. Continuez comme ça !</p>
+      </div>
+
+      <div class="add-comment">
+        <h3>Laisser un commentaire</h3>
+        <input type="text" placeholder="Votre nom">
+        <textarea rows="4" placeholder="Votre message..."></textarea>
+        <button>Envoyer</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Cereinea.fr — Tous droits réservés.
+  </footer>
+
+</body>
+</html>
